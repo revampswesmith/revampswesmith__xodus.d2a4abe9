@@ -1,0 +1,1635 @@
+JBMC version 6.5.0 (cbmc-6.5.0) 64-bit x86_64 linux
+Trying to load Java main class: Main
+Found Java main class: Main
+Java: added 2357 String or Class constant symbols
+Generating GOTO Program
+Running GOTO functions transformation passes
+Running with 16 object bits, 48 offset bits (default)
+Starting Bounded Model Checking
+Unwinding recursion java::Main.<clinit_wrapper> iteration 1
+Unwinding recursion java::Main.<clinit_wrapper> iteration 1
+Unwinding recursion java::Main.<clinit_wrapper> iteration 1
+Unwinding recursion java::Main.<clinit_wrapper> iteration 1
+Unwinding recursion java::Main.<clinit_wrapper> iteration 1
+Unwinding recursion java::Main.<clinit_wrapper> iteration 1
+Unwinding recursion java::java.lang.Integer.<clinit_wrapper> iteration 1
+Unwinding loop java::Main.nondetMap_Integer_Integer:(I)LMap;.0 iteration 1 file Main.java line 188 function java::Main.nondetMap_Integer_Integer:(I)LMap; bytecode-index 19 thread 0
+Unwinding recursion java::java.lang.Integer.<clinit_wrapper> iteration 1
+Unwinding loop java::Main.nondetMap_Integer_Integer:(I)LMap;.0 iteration 2 file Main.java line 188 function java::Main.nondetMap_Integer_Integer:(I)LMap; bytecode-index 19 thread 0
+Unwinding recursion java::java.lang.Integer.<clinit_wrapper> iteration 1
+Unwinding loop java::Main.nondetMap_Integer_Integer:(I)LMap;.0 iteration 1 file Main.java line 188 function java::Main.nondetMap_Integer_Integer:(I)LMap; bytecode-index 19 thread 0
+Unwinding recursion java::java.lang.Integer.<clinit_wrapper> iteration 1
+Unwinding loop java::Main.nondetMap_Integer_Integer:(I)LMap;.0 iteration 2 file Main.java line 188 function java::Main.nondetMap_Integer_Integer:(I)LMap; bytecode-index 19 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion java::java.lang.Integer.<clinit_wrapper> iteration 1
+Unwinding loop java::Main.nondetPersistentSequentialDictionary:(I)LPersistentSequentialDictionary;.0 iteration 1 file Main.java line 157 function java::Main.nondetPersistentSequentialDictionary:(I)LPersistentSequentialDictionary; bytecode-index 25 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion java::java.lang.Integer.<clinit_wrapper> iteration 1
+Unwinding loop java::Main.nondetPersistentSequentialDictionary:(I)LPersistentSequentialDictionary;.0 iteration 2 file Main.java line 157 function java::Main.nondetPersistentSequentialDictionary:(I)LPersistentSequentialDictionary; bytecode-index 25 thread 0
+Unwinding recursion java::java.lang.Integer.<clinit_wrapper> iteration 1
+Unwinding loop java::Main.nondetMap_String_Integer:(I)LMap;.0 iteration 1 file Main.java line 201 function java::Main.nondetMap_String_Integer:(I)LMap; bytecode-index 21 thread 0
+Unwinding recursion java::java.lang.Integer.<clinit_wrapper> iteration 1
+Unwinding loop java::Main.nondetMap_String_Integer:(I)LMap;.0 iteration 2 file Main.java line 201 function java::Main.nondetMap_String_Integer:(I)LMap; bytecode-index 21 thread 0
+Unwinding recursion java::java.lang.Integer.<clinit_wrapper> iteration 1
+Unwinding loop java::Main.nondetMap_Integer_String:(I)LMap;.0 iteration 1 file Main.java line 214 function java::Main.nondetMap_Integer_String:(I)LMap; bytecode-index 21 thread 0
+Unwinding recursion java::java.lang.Integer.<clinit_wrapper> iteration 1
+Unwinding loop java::Main.nondetMap_Integer_String:(I)LMap;.0 iteration 2 file Main.java line 214 function java::Main.nondetMap_Integer_String:(I)LMap; bytecode-index 21 thread 0
+Unwinding loop java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.0 iteration 1 file Main.java line 234 function java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z bytecode-index 26 thread 0
+Unwinding loop java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.0 iteration 2 file Main.java line 234 function java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z bytecode-index 26 thread 0
+Not unwinding loop java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.0 iteration 3 file Main.java line 234 function java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z bytecode-index 26 thread 0
+Unwinding loop java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.1 iteration 1 file Main.java line 238 function java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z bytecode-index 53 thread 0
+Unwinding loop java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.1 iteration 2 file Main.java line 238 function java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z bytecode-index 53 thread 0
+Not unwinding loop java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.1 iteration 3 file Main.java line 238 function java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z bytecode-index 53 thread 0
+Unwinding recursion java::java.lang.Integer.<clinit_wrapper> iteration 1
+Unwinding loop java::Main.nondetMap_String_Integer:(I)LMap;.0 iteration 1 file Main.java line 201 function java::Main.nondetMap_String_Integer:(I)LMap; bytecode-index 21 thread 0
+Unwinding loop java::Main.nondetMap_String_Integer:(I)LMap;.0 iteration 2 file Main.java line 201 function java::Main.nondetMap_String_Integer:(I)LMap; bytecode-index 21 thread 0
+Unwinding loop java::Main.nondetMap_Integer_String:(I)LMap;.0 iteration 1 file Main.java line 214 function java::Main.nondetMap_Integer_String:(I)LMap; bytecode-index 21 thread 0
+Unwinding loop java::Main.nondetMap_Integer_String:(I)LMap;.0 iteration 2 file Main.java line 214 function java::Main.nondetMap_Integer_String:(I)LMap; bytecode-index 21 thread 0
+Unwinding loop java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.0 iteration 1 file Main.java line 234 function java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z bytecode-index 26 thread 0
+Unwinding loop java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.0 iteration 2 file Main.java line 234 function java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z bytecode-index 26 thread 0
+Not unwinding loop java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.0 iteration 3 file Main.java line 234 function java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z bytecode-index 26 thread 0
+Unwinding loop java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.1 iteration 1 file Main.java line 238 function java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z bytecode-index 53 thread 0
+Unwinding loop java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.1 iteration 2 file Main.java line 238 function java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z bytecode-index 53 thread 0
+Not unwinding loop java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.1 iteration 3 file Main.java line 238 function java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z bytecode-index 53 thread 0
+Unwinding loop java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.0 iteration 1 file Main.java line 234 function java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z bytecode-index 26 thread 0
+Unwinding loop java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.0 iteration 2 file Main.java line 234 function java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z bytecode-index 26 thread 0
+Not unwinding loop java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.0 iteration 3 file Main.java line 234 function java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z bytecode-index 26 thread 0
+Unwinding loop java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.1 iteration 1 file Main.java line 238 function java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z bytecode-index 53 thread 0
+Unwinding loop java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.1 iteration 2 file Main.java line 238 function java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z bytecode-index 53 thread 0
+Not unwinding loop java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.1 iteration 3 file Main.java line 238 function java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z bytecode-index 53 thread 0
+aborting path on assume(false) at file Main.java line 90 function java::Main.testDelete:()V bytecode-index 45 thread 0
+aborting path on assume(false) at file Main.java line 91 function java::Main.testDelete:()V bytecode-index 54 thread 0
+Runtime Symex: 5.78484s
+size of program expression: 22369 steps
+simple slicing removed 6 assignments
+Generated 2486 VCC(s), 1175 remaining after simplification
+Runtime Postprocess Equation: 0.00727287s
+Passing problem to string refinement loop with MiniSAT 2.2.1 without simplifier
+converting SSA
+Runtime Convert SSA: 1.37123s
+Running string refinement loop with MiniSAT 2.2.1 without simplifier
+Runtime Post-process: 4.182e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.817e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.771e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.12e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.123e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.102e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.656e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.081e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.88e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.18e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.09e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.304e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.048e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.393e-06s
+141 variables, 782 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.862e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.495e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.916e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.959e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.994e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.147e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.967e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.027e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.002e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.149e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.884e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.115e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.424e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.264e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.13e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.05e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.904e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.2e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.89e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.128e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.263e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.079e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.035e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.018e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.628e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.077e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.032e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.904e-06s
+141 variables, 782 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.05e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.046e-06s
+141 variables, 782 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.854e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.132e-06s
+141 variables, 782 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.843e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.095e-06s
+141 variables, 782 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.959e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.364e-06s
+141 variables, 782 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.147e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.214e-06s
+141 variables, 782 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.983e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.31e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.773e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.833e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.983e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.885e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.749e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.553e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.941e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.338e-06s
+141 variables, 782 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.941e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.19e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.367e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.047e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.025e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.805e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.747e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.822e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.812e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.532e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.102e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.531e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.267e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.218e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.247e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.066e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.911e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.087e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.854e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.054e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.093e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.955e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.631e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.117e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.081e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.183e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.375e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.195e-06s
+141 variables, 782 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.793e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.23e-06s
+141 variables, 782 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.916e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.083e-06s
+141 variables, 782 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.742e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.113e-06s
+141 variables, 782 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.822e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.986e-06s
+141 variables, 782 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.128e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.99e-06s
+141 variables, 782 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.792e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.106e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.821e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.141e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.14e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.214e-06s
+141 variables, 782 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.819e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.021e-06s
+141 variables, 782 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.751e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.017e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.759e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.914e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.881e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.824e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.457e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.531e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.314e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.75e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.108e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.91e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.258e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.45e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.5e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.49e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.5e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.07e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.113e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.96e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.36e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.11e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.02e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.87e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.125e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.813e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.538e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.926e-06s
+141 variables, 782 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.552e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.525e-06s
+141 variables, 782 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.683e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.277e-06s
+141 variables, 782 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.168e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.413e-06s
+141 variables, 782 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.708e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.055e-06s
+141 variables, 782 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.748e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.049e-06s
+141 variables, 782 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+737843 variables, 2085363 clauses
+SAT checker: instance is SATISFIABLE
+BV-Refinement: got SAT, and it simulates => SAT
+Total iterations: 1
+Runtime Post-process: 3.93e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.43e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.448e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.396e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.333e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.232e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.306e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.008e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.041e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.076e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.116e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.497e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.218e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.84e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.357e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.805e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.124e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.73e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.141e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.293e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.06e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.388e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.117e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.853e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.926e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.042e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.118e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.099e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.62e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.784e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.063e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.519e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.521e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.634e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.088e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.908e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.564e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.549e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.786e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.842e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.443e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.811e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.605e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.9e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.654e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.601e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.602e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.819e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.711e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.703e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.951e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.206e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.627e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.724e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.816e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.4e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.847e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.696e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.482e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.22e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.62e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.738e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.798e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.255e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.682e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.74e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.973e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.608e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.187e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.915e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.754e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.722e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.565e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.771e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.193e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.582e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.982e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.942e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.206e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.434e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.577e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.886e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.647e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.771e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.575e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.457e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.89e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.099e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.53e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.674e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.011e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.197e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.538e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.732e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.642e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.876e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.987e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.784e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.938e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.566e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.421e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.556e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.862e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.086e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.461e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.41e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.015e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.76e-07s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.57e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 5.05e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.105e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.55e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 4.65e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.017e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.488e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.03e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.055e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.03e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.64e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.022e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.42e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 5.42e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.91e-07s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.45e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.13e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.496e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.614e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.262e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.846e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.366e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.597e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.852e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.611e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.298e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.219e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.102e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.634e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.036e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.308e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.138e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.91e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.625e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.522e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.131e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.058e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.671e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.741e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.914e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.918e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.063e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.905e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.567e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.927e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.965e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.508e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.784e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.843e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.59e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.588e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.48e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.879e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.436e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.008e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.464e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.705e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.788e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.471e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.188e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.198e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.4e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.44e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.61e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.233e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.688e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.658e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.103e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.583e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.902e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.611e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.335e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.414e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.272e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.169e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.942e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.813e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.713e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.299e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.815e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.224e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.59e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.688e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.731e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.482e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.161e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.619e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.584e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.102e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.311e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.5e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.17e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.2e-07s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.27e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 5.22e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 5.872e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 5.179e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.178e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.538e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.296e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.561e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.634e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.365e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.107e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.401e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.898e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.981e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.112e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.383e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.948e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.064e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+740822 variables, 1776583 clauses
+SAT checker: instance is UNSATISFIABLE
+BV-Refinement: got UNSAT, and the proof passes => UNSAT
+Total iterations: 1
+Runtime Solver: 65.0769s
+Runtime decision procedure: 66.4533s
+
+** Results:
+[array-create-negative-size.1] Array size should be >= 0: SUCCESS
+[array-create-negative-size.2] Array size should be >= 0: SUCCESS
+[array-create-negative-size.3] Array size should be >= 0: SUCCESS
+[array-create-negative-size.4] Array size should be >= 0: SUCCESS
+[array-create-negative-size.5] Array size should be >= 0: SUCCESS
+[array-create-negative-size.6] Array size should be >= 0: SUCCESS
+[array-create-negative-size.7] Array size should be >= 0: SUCCESS
+[array-create-negative-size.8] Array size should be >= 0: SUCCESS
+[array-create-negative-size.9] Array size should be >= 0: SUCCESS
+function java::java.lang.String.length:()I
+[java::java.lang.String.length:()I.1] assertion: SUCCESS
+
+function java::java.lang.String.startsWith:(Ljava/lang/String;)Z
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.1] assertion: SUCCESS
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.2] assertion: SUCCESS
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.3] assertion: SUCCESS
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.4] assertion: SUCCESS
+
+AtomicInteger.java function java::AtomicInteger.<init>:(I)V
+[java::AtomicInteger.<init>:(I)V.null-pointer-exception.1] line 7 Null pointer check: SUCCESS
+[java::AtomicInteger.<init>:(I)V.null-pointer-exception.2] line 8 Null pointer check: SUCCESS
+
+AtomicInteger.java function java::AtomicInteger.get:()I
+[java::AtomicInteger.get:()I.null-pointer-exception.1] line 12 Null pointer check: SUCCESS
+
+AtomicInteger.java function java::AtomicInteger.incrementAndGet:()I
+[java::AtomicInteger.incrementAndGet:()I.null-pointer-exception.1] line 21 Null pointer check: SUCCESS
+[java::AtomicInteger.incrementAndGet:()I.null-pointer-exception.2] line 21 Null pointer check: SUCCESS
+[java::AtomicInteger.incrementAndGet:()I.null-pointer-exception.3] line 21 Null pointer check: SUCCESS
+
+AtomicInteger.java function java::AtomicInteger.set:(I)V
+[java::AtomicInteger.set:(I)V.null-pointer-exception.1] line 16 Null pointer check: SUCCESS
+
+ByteIterable.java function java::ByteIterable.<init>:(I)V
+[java::ByteIterable.<init>:(I)V.null-pointer-exception.1] line 4 Null pointer check: SUCCESS
+[java::ByteIterable.<init>:(I)V.null-pointer-exception.2] line 6 Null pointer check: SUCCESS
+[java::ByteIterable.<init>:(I)V.null-pointer-exception.3] line 8 Null pointer check: SUCCESS
+
+ByteIterable.java function java::ByteIterable.getData:()I
+[java::ByteIterable.getData:()I.null-pointer-exception.1] line 12 Null pointer check: SUCCESS
+
+Main.java function java::Main.<clinit>:()V
+[java::Main.<clinit>:()V.null-pointer-exception.1] line 3 Null pointer check: SUCCESS
+[java::Main.<clinit>:()V.null-pointer-exception.2] line 15 Null pointer check: SUCCESS
+[java::Main.<clinit>:()V.null-pointer-exception.3] line 16 Null pointer check: SUCCESS
+[java::Main.<clinit>:()V.null-pointer-exception.4] line 18 Null pointer check: SUCCESS
+[java::Main.<clinit>:()V.null-pointer-exception.5] line 19 Null pointer check: SUCCESS
+[java::Main.<clinit>:()V.null-pointer-exception.6] line 20 Null pointer check: SUCCESS
+
+Main.java function java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z
+[java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.bad-dynamic-cast.1] line 231 Dynamic cast check: SUCCESS
+[java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.null-pointer-exception.1] line 231 Null pointer check: SUCCESS
+[java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.null-pointer-exception.2] line 231 Null pointer check: SUCCESS
+[java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.null-pointer-exception.3] line 231 Null pointer check: SUCCESS
+[java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.null-pointer-exception.4] line 231 Null pointer check: SUCCESS
+[java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.bad-dynamic-cast.2] line 232 Dynamic cast check: SUCCESS
+[java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.null-pointer-exception.5] line 232 Null pointer check: SUCCESS
+[java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.null-pointer-exception.6] line 232 Null pointer check: SUCCESS
+[java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.null-pointer-exception.7] line 232 Null pointer check: SUCCESS
+[java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.null-pointer-exception.8] line 232 Null pointer check: SUCCESS
+[java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.unwind.0] line 234 unwinding assertion loop 0: SUCCESS
+[java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.bad-dynamic-cast.3] line 235 Dynamic cast check: SUCCESS
+[java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.null-pointer-exception.9] line 235 Null pointer check: SUCCESS
+[java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.null-pointer-exception.10] line 235 Null pointer check: SUCCESS
+[java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.null-pointer-exception.11] line 235 Null pointer check: SUCCESS
+[java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.null-pointer-exception.12] line 235 Null pointer check: SUCCESS
+[java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.bad-dynamic-cast.4] line 236 Dynamic cast check: SUCCESS
+[java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.null-pointer-exception.13] line 236 Null pointer check: SUCCESS
+[java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.null-pointer-exception.14] line 236 Null pointer check: SUCCESS
+[java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.null-pointer-exception.15] line 236 Null pointer check: SUCCESS
+[java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.null-pointer-exception.16] line 236 Null pointer check: SUCCESS
+[java::Main.check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.unwind.1] line 238 unwinding assertion loop 1: SUCCESS
+
+Main.java function java::Main.initg1:()V
+[java::Main.initg1:()V.null-pointer-exception.1] line 140 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetMap_Integer_Integer:(I)LMap;
+[java::Main.nondetMap_Integer_Integer:(I)LMap;.null-pointer-exception.1] line 182 Null pointer check: SUCCESS
+[java::Main.nondetMap_Integer_Integer:(I)LMap;.null-pointer-exception.2] line 186 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetMap_Integer_String:(I)LMap;
+[java::Main.nondetMap_Integer_String:(I)LMap;.null-pointer-exception.1] line 207 Null pointer check: SUCCESS
+[java::Main.nondetMap_Integer_String:(I)LMap;.null-pointer-exception.2] line 212 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetMap_String_Integer:(I)LMap;
+[java::Main.nondetMap_String_Integer:(I)LMap;.null-pointer-exception.1] line 194 Null pointer check: SUCCESS
+[java::Main.nondetMap_String_Integer:(I)LMap;.null-pointer-exception.2] line 199 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetPersistentSequentialDictionary:(I)LPersistentSequentialDictionary;
+[java::Main.nondetPersistentSequentialDictionary:(I)LPersistentSequentialDictionary;.null-pointer-exception.1] line 149 Null pointer check: SUCCESS
+[java::Main.nondetPersistentSequentialDictionary:(I)LPersistentSequentialDictionary;.null-pointer-exception.2] line 155 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetPersistentSequentialDictionaryNew:(I)LPersistentSequentialDictionaryNew;
+[java::Main.nondetPersistentSequentialDictionaryNew:(I)LPersistentSequentialDictionaryNew;.null-pointer-exception.1] line 173 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetPersistentStoreTransaction:(I)LPersistentStoreTransaction;
+[java::Main.nondetPersistentStoreTransaction:(I)LPersistentStoreTransaction;.null-pointer-exception.1] line 167 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetTxnProvider:(I)LTxnProvider;
+[java::Main.nondetTxnProvider:(I)LTxnProvider;.null-pointer-exception.1] line 132 Null pointer check: SUCCESS
+
+Main.java function java::Main.object_equals:(Ljava/lang/Object;Ljava/lang/Object;)Z
+[java::Main.object_equals:(Ljava/lang/Object;Ljava/lang/Object;)Z.null-pointer-exception.1] line 145 Null pointer check: SUCCESS
+
+Main.java function java::Main.testDelete:()V
+[java::Main.testDelete:()V.1] line 79 no uncaught exception: SUCCESS
+[java::Main.testDelete:()V.null-pointer-exception.1] line 85 Null pointer check: SUCCESS
+[java::Main.testDelete:()V.null-pointer-exception.2] line 86 Null pointer check: SUCCESS
+[java::Main.testDelete:()V.null-pointer-exception.3] line 88 Null pointer check: SUCCESS
+[java::Main.testDelete:()V.null-pointer-exception.4] line 89 Null pointer check: SUCCESS
+[java::Main.testDelete:()V.assertion.1] line 90 assertion at file Main.java line 90 function java::Main.testDelete:()V bytecode-index 45: SUCCESS
+[java::Main.testDelete:()V.null-pointer-exception.5] line 90 Null pointer check: SUCCESS
+[java::Main.testDelete:()V.assertion.2] line 91 assertion at file Main.java line 91 function java::Main.testDelete:()V bytecode-index 54: SUCCESS
+[java::Main.testDelete:()V.null-pointer-exception.6] line 91 Null pointer check: SUCCESS
+
+Main.java function java::Main.updated_check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z
+[java::Main.updated_check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.null-pointer-exception.1] line 220 Null pointer check: SUCCESS
+[java::Main.updated_check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.null-pointer-exception.2] line 220 Null pointer check: SUCCESS
+[java::Main.updated_check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.null-pointer-exception.3] line 220 Null pointer check: SUCCESS
+[java::Main.updated_check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.null-pointer-exception.4] line 220 Null pointer check: SUCCESS
+[java::Main.updated_check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.null-pointer-exception.5] line 221 Null pointer check: SUCCESS
+[java::Main.updated_check:(LPersistentSequentialDictionary;LPersistentSequentialDictionaryNew;)Z.null-pointer-exception.6] line 221 Null pointer check: SUCCESS
+
+Map.java function java::Map$1.<init>:(LMap;)V
+[java::Map$1.<init>:(LMap;)V.null-pointer-exception.1] line 99 Null pointer check: SUCCESS
+[java::Map$1.<init>:(LMap;)V.null-pointer-exception.2] line 99 Null pointer check: SUCCESS
+[java::Map$1.<init>:(LMap;)V.null-pointer-exception.3] line 101 Null pointer check: SUCCESS
+[java::Map$1.<init>:(LMap;)V.null-pointer-exception.4] line 101 Null pointer check: SUCCESS
+[java::Map$1.<init>:(LMap;)V.null-pointer-exception.5] line 101 Null pointer check: SUCCESS
+[java::Map$1.<init>:(LMap;)V.null-pointer-exception.6] line 101 Null pointer check: SUCCESS
+
+Map.java function java::Map$1.hasNext:()Z
+[java::Map$1.hasNext:()Z.null-pointer-exception.1] line 105 Null pointer check: SUCCESS
+
+Map.java function java::Map$1.next:()Ljava/lang/Object;
+[java::Map$1.next:()Ljava/lang/Object;.null-pointer-exception.1] line 110 Null pointer check: SUCCESS
+[java::Map$1.next:()Ljava/lang/Object;.null-pointer-exception.2] line 111 Null pointer check: SUCCESS
+[java::Map$1.next:()Ljava/lang/Object;.null-pointer-exception.3] line 111 Null pointer check: SUCCESS
+[java::Map$1.next:()Ljava/lang/Object;.null-pointer-exception.4] line 112 Null pointer check: SUCCESS
+[java::Map$1.next:()Ljava/lang/Object;.null-pointer-exception.5] line 112 Null pointer check: SUCCESS
+[java::Map$1.next:()Ljava/lang/Object;.null-pointer-exception.6] line 113 Null pointer check: SUCCESS
+[java::Map$1.next:()Ljava/lang/Object;.null-pointer-exception.7] line 113 Null pointer check: SUCCESS
+[java::Map$1.next:()Ljava/lang/Object;.null-pointer-exception.8] line 114 Null pointer check: SUCCESS
+
+Map.java function java::Map.<init>:()V
+[java::Map.<init>:()V.null-pointer-exception.1] line 13 Null pointer check: SUCCESS
+[java::Map.<init>:()V.null-pointer-exception.2] line 14 Null pointer check: SUCCESS
+[java::Map.<init>:()V.null-pointer-exception.3] line 15 Null pointer check: SUCCESS
+[java::Map.<init>:()V.null-pointer-exception.4] line 16 Null pointer check: SUCCESS
+[java::Map.<init>:()V.null-pointer-exception.5] line 17 Null pointer check: SUCCESS
+
+Map.java function java::Map.access$000:(LMap;)Ljava/lang/Object;
+[java::Map.access$000:(LMap;)Ljava/lang/Object;.null-pointer-exception.1] line 4 Null pointer check: SUCCESS
+
+Map.java function java::Map.access$100:(LMap;)Ljava/lang/Object;
+[java::Map.access$100:(LMap;)Ljava/lang/Object;.null-pointer-exception.1] line 4 Null pointer check: SUCCESS
+
+Map.java function java::Map.equals:(Ljava/lang/Object;)Z
+[java::Map.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 31 Dynamic cast check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 32 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 32 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.3] line 32 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.4] line 33 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.5] line 33 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.6] line 33 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.7] line 34 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.8] line 34 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.9] line 34 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.10] line 35 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.11] line 35 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.12] line 35 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.13] line 38 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.14] line 38 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.15] line 38 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.16] line 39 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.17] line 39 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.18] line 39 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.19] line 40 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.20] line 40 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.21] line 40 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.22] line 41 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.23] line 41 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.24] line 41 Null pointer check: SUCCESS
+
+Map.java function java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.1] line 130 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.2] line 130 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.3] line 131 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.4] line 133 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.5] line 135 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.6] line 135 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.7] line 136 Null pointer check: SUCCESS
+
+Map.java function java::Map.iterator:()Ljava/util/Iterator;
+[java::Map.iterator:()Ljava/util/Iterator;.null-pointer-exception.1] line 99 Null pointer check: SUCCESS
+
+Map.java function java::Map.object_equals:(Ljava/lang/Object;Ljava/lang/Object;)Z
+[java::Map.object_equals:(Ljava/lang/Object;Ljava/lang/Object;)Z.null-pointer-exception.1] line 23 Null pointer check: SUCCESS
+
+Map.java function java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.1] line 59 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.2] line 60 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.3] line 61 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.4] line 64 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.5] line 64 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.6] line 65 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.7] line 66 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.8] line 67 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.9] line 70 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.10] line 71 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.11] line 72 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.12] line 75 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.13] line 75 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.14] line 76 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.15] line 77 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.16] line 78 Null pointer check: SUCCESS
+
+Map.java function java::Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;
+[java::Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.1] line 158 Null pointer check: SUCCESS
+[java::Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.2] line 159 Null pointer check: SUCCESS
+[java::Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.3] line 159 Null pointer check: SUCCESS
+[java::Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.4] line 160 Null pointer check: SUCCESS
+[java::Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.5] line 161 Null pointer check: SUCCESS
+[java::Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.6] line 162 Null pointer check: SUCCESS
+[java::Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.7] line 166 Null pointer check: SUCCESS
+[java::Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.8] line 167 Null pointer check: SUCCESS
+[java::Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.9] line 167 Null pointer check: SUCCESS
+[java::Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.10] line 168 Null pointer check: SUCCESS
+[java::Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.11] line 169 Null pointer check: SUCCESS
+[java::Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.12] line 170 Null pointer check: SUCCESS
+
+PersistentSequence.java function java::PersistentSequence.<init>:(Ljava/lang/String;I)V
+[java::PersistentSequence.<init>:(Ljava/lang/String;I)V.null-pointer-exception.2] line 23 Null pointer check: SUCCESS
+[java::PersistentSequence.<init>:(Ljava/lang/String;I)V.null-pointer-exception.1] line 27 Null pointer check: SUCCESS
+[java::PersistentSequence.<init>:(Ljava/lang/String;I)V.null-pointer-exception.3] line 28 Null pointer check: SUCCESS
+[java::PersistentSequence.<init>:(Ljava/lang/String;I)V.null-pointer-exception.4] line 29 Null pointer check: SUCCESS
+[java::PersistentSequence.<init>:(Ljava/lang/String;I)V.null-pointer-exception.5] line 33 Null pointer check: SUCCESS
+[java::PersistentSequence.<init>:(Ljava/lang/String;I)V.null-pointer-exception.6] line 33 Null pointer check: SUCCESS
+[java::PersistentSequence.<init>:(Ljava/lang/String;I)V.null-pointer-exception.7] line 34 Null pointer check: SUCCESS
+[java::PersistentSequence.<init>:(Ljava/lang/String;I)V.null-pointer-exception.8] line 34 Null pointer check: SUCCESS
+
+PersistentSequence.java function java::PersistentSequence.get:()I
+[java::PersistentSequence.get:()I.null-pointer-exception.1] line 43 Null pointer check: SUCCESS
+[java::PersistentSequence.get:()I.null-pointer-exception.2] line 43 Null pointer check: SUCCESS
+
+PersistentSequence.java function java::PersistentSequence.increment:()I
+[java::PersistentSequence.increment:()I.null-pointer-exception.1] line 61 Null pointer check: SUCCESS
+[java::PersistentSequence.increment:()I.null-pointer-exception.2] line 63 Null pointer check: SUCCESS
+[java::PersistentSequence.increment:()I.null-pointer-exception.3] line 63 Null pointer check: SUCCESS
+
+PersistentSequence.java function java::PersistentSequence.set:(I)V
+[java::PersistentSequence.set:(I)V.null-pointer-exception.1] line 47 Null pointer check: SUCCESS
+[java::PersistentSequence.set:(I)V.null-pointer-exception.2] line 47 Null pointer check: SUCCESS
+
+PersistentSequentialDictionary.java function java::PersistentSequentialDictionary.<init>:(LPersistentSequence;LTwoColumnTable;)V
+[java::PersistentSequentialDictionary.<init>:(LPersistentSequence;LTwoColumnTable;)V.null-pointer-exception.1] line 25 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionary.<init>:(LPersistentSequence;LTwoColumnTable;)V.null-pointer-exception.2] line 26 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionary.<init>:(LPersistentSequence;LTwoColumnTable;)V.null-pointer-exception.3] line 27 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionary.<init>:(LPersistentSequence;LTwoColumnTable;)V.null-pointer-exception.4] line 28 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionary.<init>:(LPersistentSequence;LTwoColumnTable;)V.null-pointer-exception.5] line 28 Null pointer check: SUCCESS
+
+PersistentSequentialDictionary.java function java::PersistentSequentialDictionary.delete:(LPersistentStoreTransaction;Ljava/lang/String;)I
+[java::PersistentSequentialDictionary.delete:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.1] line 83 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionary.delete:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.2] line 84 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionary.delete:(LPersistentStoreTransaction;Ljava/lang/String;)I.bad-dynamic-cast.1] line 88 Dynamic cast check: SUCCESS
+[java::PersistentSequentialDictionary.delete:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.3] line 88 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionary.delete:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.4] line 88 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionary.delete:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.5] line 89 Null pointer check: SUCCESS
+
+PersistentSequentialDictionary.java function java::PersistentSequentialDictionary.getId:(LPersistentStoreTransaction;Ljava/lang/String;)I
+[java::PersistentSequentialDictionary.getId:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.1] line 112 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionary.getId:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.2] line 112 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionary.getId:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.3] line 113 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionary.getId:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.4] line 114 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionary.getId:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.5] line 114 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionary.getId:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.6] line 115 Null pointer check: SUCCESS
+
+PersistentSequentialDictionary.java function java::PersistentSequentialDictionary.getOrAllocateId:(LTxnProvider;Ljava/lang/String;)I
+[java::PersistentSequentialDictionary.getOrAllocateId:(LTxnProvider;Ljava/lang/String;)I.bad-dynamic-cast.1] line 43 Dynamic cast check: SUCCESS
+[java::PersistentSequentialDictionary.getOrAllocateId:(LTxnProvider;Ljava/lang/String;)I.null-pointer-exception.1] line 43 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionary.getOrAllocateId:(LTxnProvider;Ljava/lang/String;)I.null-pointer-exception.2] line 43 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionary.getOrAllocateId:(LTxnProvider;Ljava/lang/String;)I.null-pointer-exception.3] line 45 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionary.getOrAllocateId:(LTxnProvider;Ljava/lang/String;)I.null-pointer-exception.4] line 49 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionary.getOrAllocateId:(LTxnProvider;Ljava/lang/String;)I.null-pointer-exception.5] line 50 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionary.getOrAllocateId:(LTxnProvider;Ljava/lang/String;)I.null-pointer-exception.6] line 50 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionary.getOrAllocateId:(LTxnProvider;Ljava/lang/String;)I.null-pointer-exception.7] line 52 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionary.getOrAllocateId:(LTxnProvider;Ljava/lang/String;)I.null-pointer-exception.8] line 52 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionary.getOrAllocateId:(LTxnProvider;Ljava/lang/String;)I.bad-dynamic-cast.2] line 53 Dynamic cast check: SUCCESS
+[java::PersistentSequentialDictionary.getOrAllocateId:(LTxnProvider;Ljava/lang/String;)I.null-pointer-exception.9] line 53 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionary.getOrAllocateId:(LTxnProvider;Ljava/lang/String;)I.null-pointer-exception.10] line 53 Null pointer check: SUCCESS
+
+PersistentSequentialDictionaryNew.java function java::PersistentSequentialDictionaryNew.<init>:(LPersistentSequence;LTwoColumnTable;LMap;LMap;)V
+[java::PersistentSequentialDictionaryNew.<init>:(LPersistentSequence;LTwoColumnTable;LMap;LMap;)V.null-pointer-exception.1] line 18 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionaryNew.<init>:(LPersistentSequence;LTwoColumnTable;LMap;LMap;)V.null-pointer-exception.2] line 19 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionaryNew.<init>:(LPersistentSequence;LTwoColumnTable;LMap;LMap;)V.null-pointer-exception.3] line 20 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionaryNew.<init>:(LPersistentSequence;LTwoColumnTable;LMap;LMap;)V.null-pointer-exception.4] line 21 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionaryNew.<init>:(LPersistentSequence;LTwoColumnTable;LMap;LMap;)V.null-pointer-exception.5] line 22 Null pointer check: SUCCESS
+
+PersistentSequentialDictionaryNew.java function java::PersistentSequentialDictionaryNew.delete:(LPersistentStoreTransaction;Ljava/lang/String;)I
+[java::PersistentSequentialDictionaryNew.delete:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.1] line 75 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionaryNew.delete:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.2] line 76 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionaryNew.delete:(LPersistentStoreTransaction;Ljava/lang/String;)I.bad-dynamic-cast.1] line 80 Dynamic cast check: SUCCESS
+[java::PersistentSequentialDictionaryNew.delete:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.3] line 80 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionaryNew.delete:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.4] line 80 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionaryNew.delete:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.5] line 81 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionaryNew.delete:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.6] line 81 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionaryNew.delete:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.7] line 82 Null pointer check: SUCCESS
+
+PersistentSequentialDictionaryNew.java function java::PersistentSequentialDictionaryNew.getId:(LPersistentStoreTransaction;Ljava/lang/String;)I
+[java::PersistentSequentialDictionaryNew.getId:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.1] line 106 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionaryNew.getId:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.2] line 106 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionaryNew.getId:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.3] line 107 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionaryNew.getId:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.4] line 108 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionaryNew.getId:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.5] line 108 Null pointer check: SUCCESS
+[java::PersistentSequentialDictionaryNew.getId:(LPersistentStoreTransaction;Ljava/lang/String;)I.null-pointer-exception.6] line 109 Null pointer check: SUCCESS
+
+PersistentStoreTransaction.java function java::PersistentStoreTransaction.<init>:()V
+[java::PersistentStoreTransaction.<init>:()V.null-pointer-exception.1] line 7 Null pointer check: SUCCESS
+
+PersistentStoreTransaction.java function java::PersistentStoreTransaction.<init>:(ILjava/lang/String;ILjava/lang/String;)V
+[java::PersistentStoreTransaction.<init>:(ILjava/lang/String;ILjava/lang/String;)V.null-pointer-exception.1] line 8 Null pointer check: SUCCESS
+[java::PersistentStoreTransaction.<init>:(ILjava/lang/String;ILjava/lang/String;)V.null-pointer-exception.2] line 9 Null pointer check: SUCCESS
+[java::PersistentStoreTransaction.<init>:(ILjava/lang/String;ILjava/lang/String;)V.null-pointer-exception.3] line 10 Null pointer check: SUCCESS
+[java::PersistentStoreTransaction.<init>:(ILjava/lang/String;ILjava/lang/String;)V.null-pointer-exception.4] line 11 Null pointer check: SUCCESS
+[java::PersistentStoreTransaction.<init>:(ILjava/lang/String;ILjava/lang/String;)V.null-pointer-exception.5] line 12 Null pointer check: SUCCESS
+
+PersistentStoreTransaction.java function java::PersistentStoreTransaction.equals:(Ljava/lang/Object;)Z
+[java::PersistentStoreTransaction.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 179 Dynamic cast check: SUCCESS
+[java::PersistentStoreTransaction.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 180 Null pointer check: SUCCESS
+[java::PersistentStoreTransaction.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 180 Null pointer check: SUCCESS
+[java::PersistentStoreTransaction.equals:(Ljava/lang/Object;)Z.null-pointer-exception.3] line 180 Null pointer check: SUCCESS
+[java::PersistentStoreTransaction.equals:(Ljava/lang/Object;)Z.null-pointer-exception.4] line 180 Null pointer check: SUCCESS
+[java::PersistentStoreTransaction.equals:(Ljava/lang/Object;)Z.null-pointer-exception.5] line 180 Null pointer check: SUCCESS
+[java::PersistentStoreTransaction.equals:(Ljava/lang/Object;)Z.null-pointer-exception.6] line 180 Null pointer check: SUCCESS
+[java::PersistentStoreTransaction.equals:(Ljava/lang/Object;)Z.null-pointer-exception.7] line 180 Null pointer check: SUCCESS
+[java::PersistentStoreTransaction.equals:(Ljava/lang/Object;)Z.null-pointer-exception.8] line 180 Null pointer check: SUCCESS
+
+StringBinding.java function java::StringBinding.stringToEntry:(Ljava/lang/String;)LByteIterable;
+[java::StringBinding.stringToEntry:(Ljava/lang/String;)LByteIterable;.null-pointer-exception.1] line 12 Null pointer check: SUCCESS
+[java::StringBinding.stringToEntry:(Ljava/lang/String;)LByteIterable;.null-pointer-exception.2] line 13 Null pointer check: SUCCESS
+[java::StringBinding.stringToEntry:(Ljava/lang/String;)LByteIterable;.null-pointer-exception.3] line 14 Null pointer check: SUCCESS
+[java::StringBinding.stringToEntry:(Ljava/lang/String;)LByteIterable;.null-pointer-exception.4] line 15 Null pointer check: SUCCESS
+[java::StringBinding.stringToEntry:(Ljava/lang/String;)LByteIterable;.null-pointer-exception.5] line 16 Null pointer check: SUCCESS
+
+TwoColumnTable.java function java::TwoColumnTable.<init>:()V
+[java::TwoColumnTable.<init>:()V.null-pointer-exception.1] line 7 Null pointer check: SUCCESS
+[java::TwoColumnTable.<init>:()V.null-pointer-exception.2] line 8 Null pointer check: SUCCESS
+[java::TwoColumnTable.<init>:()V.null-pointer-exception.3] line 9 Null pointer check: SUCCESS
+[java::TwoColumnTable.<init>:()V.null-pointer-exception.4] line 10 Null pointer check: SUCCESS
+[java::TwoColumnTable.<init>:()V.null-pointer-exception.5] line 10 Null pointer check: SUCCESS
+[java::TwoColumnTable.<init>:()V.null-pointer-exception.6] line 11 Null pointer check: SUCCESS
+[java::TwoColumnTable.<init>:()V.null-pointer-exception.7] line 11 Null pointer check: SUCCESS
+
+TwoColumnTable.java function java::TwoColumnTable.get:(LTransaction;LByteIterable;)LByteIterable;
+[java::TwoColumnTable.get:(LTransaction;LByteIterable;)LByteIterable;.null-pointer-exception.1] line 32 Null pointer check: SUCCESS
+[java::TwoColumnTable.get:(LTransaction;LByteIterable;)LByteIterable;.bad-dynamic-cast.1] line 33 Dynamic cast check: SUCCESS
+[java::TwoColumnTable.get:(LTransaction;LByteIterable;)LByteIterable;.null-pointer-exception.2] line 33 Null pointer check: SUCCESS
+[java::TwoColumnTable.get:(LTransaction;LByteIterable;)LByteIterable;.null-pointer-exception.3] line 33 Null pointer check: SUCCESS
+[java::TwoColumnTable.get:(LTransaction;LByteIterable;)LByteIterable;.null-pointer-exception.4] line 33 Null pointer check: SUCCESS
+[java::TwoColumnTable.get:(LTransaction;LByteIterable;)LByteIterable;.null-pointer-exception.5] line 35 Null pointer check: SUCCESS
+[java::TwoColumnTable.get:(LTransaction;LByteIterable;)LByteIterable;.null-pointer-exception.6] line 35 Null pointer check: SUCCESS
+
+TwoColumnTable.java function java::TwoColumnTable.set:(LTransaction;LTransaction;LMap;LMap;)V
+[java::TwoColumnTable.set:(LTransaction;LTransaction;LMap;LMap;)V.null-pointer-exception.1] line 15 Null pointer check: SUCCESS
+[java::TwoColumnTable.set:(LTransaction;LTransaction;LMap;LMap;)V.null-pointer-exception.2] line 16 Null pointer check: SUCCESS
+[java::TwoColumnTable.set:(LTransaction;LTransaction;LMap;LMap;)V.null-pointer-exception.3] line 17 Null pointer check: SUCCESS
+[java::TwoColumnTable.set:(LTransaction;LTransaction;LMap;LMap;)V.null-pointer-exception.4] line 18 Null pointer check: SUCCESS
+
+TxnProvider.java function java::TxnProvider.<init>:(LTransaction;)V
+[java::TxnProvider.<init>:(LTransaction;)V.null-pointer-exception.1] line 5 Null pointer check: SUCCESS
+[java::TxnProvider.<init>:(LTransaction;)V.null-pointer-exception.2] line 6 Null pointer check: SUCCESS
+
+TxnProvider.java function java::TxnProvider.getTransaction:()LTransaction;
+[java::TxnProvider.getTransaction:()LTransaction;.null-pointer-exception.1] line 10 Null pointer check: SUCCESS
+
+Utils.java function java::Utils.obj_equals:(Ljava/lang/Object;Ljava/lang/Object;)Z
+[java::Utils.obj_equals:(Ljava/lang/Object;Ljava/lang/Object;)Z.null-pointer-exception.1] line 6 Null pointer check: SUCCESS
+
+java/lang/AssertionError.java function java::java.lang.AssertionError.<init>:()V
+[java::java.lang.AssertionError.<init>:()V.null-pointer-exception.1] line 49 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.<init>:()V
+[java::java.lang.Class.<init>:()V.null-pointer-exception.1] line 44 Null pointer check: SUCCESS
+[java::java.lang.Class.<init>:()V.null-pointer-exception.2] line 387 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.1] line 473 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.2] line 474 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.3] line 475 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.4] line 476 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.5] line 477 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.6] line 478 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.7] line 479 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.8] line 480 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.cproverNondetInitialize:()V
+[java::java.lang.Class.cproverNondetInitialize:()V.null-pointer-exception.1] line 454 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverNondetInitialize:()V.null-pointer-exception.2] line 455 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.desiredAssertionStatus:()Z
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.1] line 421 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.2] line 428 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.3] line 429 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.4] line 430 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.5] line 430 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.6] line 432 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.forName:(Ljava/lang/String;)Ljava/lang/Class;
+[java::java.lang.Class.forName:(Ljava/lang/String;)Ljava/lang/Class;.null-pointer-exception.1] line 114 Null pointer check: SUCCESS
+[java::java.lang.Class.forName:(Ljava/lang/String;)Ljava/lang/Class;.null-pointer-exception.2] line 115 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.getClassLoader:()Ljava/lang/ClassLoader;
+[java::java.lang.Class.getClassLoader:()Ljava/lang/ClassLoader;.null-pointer-exception.1] line 191 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.getName:()Ljava/lang/String;
+[java::java.lang.Class.getName:()Ljava/lang/String;.null-pointer-exception.1] line 158 Null pointer check: SUCCESS
+
+java/lang/Error.java function java::java.lang.Error.<init>:()V
+[java::java.lang.Error.<init>:()V.null-pointer-exception.1] line 58 Null pointer check: SUCCESS
+
+java/lang/Integer.java function java::java.lang.Integer.<init>:(I)V
+[java::java.lang.Integer.<init>:(I)V.null-pointer-exception.1] line 625 Null pointer check: SUCCESS
+[java::java.lang.Integer.<init>:(I)V.null-pointer-exception.2] line 626 Null pointer check: SUCCESS
+
+java/lang/Integer.java function java::java.lang.Integer.equals:(Ljava/lang/Object;)Z
+[java::java.lang.Integer.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 750 Dynamic cast check: SUCCESS
+[java::java.lang.Integer.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 750 Null pointer check: SUCCESS
+[java::java.lang.Integer.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 750 Null pointer check: SUCCESS
+
+java/lang/Integer.java function java::java.lang.Integer.intValue:()I
+[java::java.lang.Integer.intValue:()I.null-pointer-exception.1] line 669 Null pointer check: SUCCESS
+
+java/lang/Integer.java function java::java.lang.Integer.valueOf:(I)Ljava/lang/Integer;
+[java::java.lang.Integer.valueOf:(I)Ljava/lang/Integer;.null-pointer-exception.1] line 608 Null pointer check: SUCCESS
+
+java/lang/Number.java function java::java.lang.Number.<init>:()V
+[java::java.lang.Number.<init>:()V.null-pointer-exception.1] line 55 Null pointer check: SUCCESS
+
+java/lang/Object.java function java::java.lang.Object.<init>:()V
+[java::java.lang.Object.<init>:()V.null-pointer-exception.1] line 40 Null pointer check: SUCCESS
+
+java/lang/String.java function java::java.lang.String.equals:(Ljava/lang/Object;)Z
+[java::java.lang.String.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 1573 Dynamic cast check: SUCCESS
+
+java/lang/Throwable.java function java::java.lang.Throwable.<init>:()V
+[java::java.lang.Throwable.<init>:()V.null-pointer-exception.2] line 201 Null pointer check: SUCCESS
+[java::java.lang.Throwable.<init>:()V.null-pointer-exception.1] line 264 Null pointer check: SUCCESS
+[java::java.lang.Throwable.<init>:()V.null-pointer-exception.3] line 266 Null pointer check: SUCCESS
+
+org/cprover/CProverString.java function java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z
+[java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z.null-pointer-exception.1] line 159 Null pointer check: SUCCESS
+[java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z.null-pointer-exception.2] line 159 Null pointer check: SUCCESS
+[java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z.null-pointer-exception.3] line 159 Null pointer check: SUCCESS
+
+** 0 of 310 failed (1 iterations)
+VERIFICATION SUCCESSFUL

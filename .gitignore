@@ -1,0 +1,23 @@
+# Java
+target/
+out/
+build/
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+*.class
+*.log
+# Maven/Gradle wrappers & caches
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+.mvn/wrapper/MavenWrapperDownloader.java
+.mvn/
+gradle-app.setting
+# OS
+.DS_Store
+Thumbs.db
+tmp/

@@ -1,0 +1,16 @@
+{
+    "benchmark": "Xodus",
+    "passed_tests": [
+        "testConstructor",
+        "testGetOrAllocateId",
+        "testGetName",
+        "testGetNameByProvider",
+        "testDelete",
+        "testRename",
+        "testInvalidate"
+    ],
+    "total_tests": 7,
+    "jar_path": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/Xodus/build/libs/Xodus-1.0.jar",
+    "output_dir": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/Xodus/stats",
+    "failed": []
+}
